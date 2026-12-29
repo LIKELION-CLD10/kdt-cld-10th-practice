@@ -1,0 +1,13 @@
+# IntelliJ / Java build output
+.idea/
+*.iml
+out/
+*.class
+.DS_Store
+Thumbs.db
+
+# 미공개 해설은 커밋 대상에서 제외
+**/해설/
+
+# 해설 공개 시 해당 날짜만 주석 해제
+# !/01-java/2026-12-30/해설/
