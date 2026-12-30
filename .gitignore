@@ -11,4 +11,4 @@ Thumbs.db
 **/src/solution/
 
 # 해설 공개 시 해당 날짜만 주석 해제
-# !/01-java/2026-12-30/src/solution/
+!/01-java/2026-12-30/src/solution/
