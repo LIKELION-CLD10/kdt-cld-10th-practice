@@ -4,27 +4,30 @@
 
 개발 환경과 Java 첫걸음 · **18문제**
 
-[실습 자료 받기](../../실습도움말.md#2-실습-자료-받기) · [Java 1 전체 문제](src/question/문제.md)
+[실습 자료 받기](../../실습도움말.md#1-intellij에서-저장소-복제-열기) · [Java 1 전체 문제](src/question/문제.md)
 
-먼저 직접 풀어보세요. 오늘 오후 4시에 해설이 공개되면 [해설 및 모범 코드 받기](../../실습도움말.md#3-새-실습-자료와-해설-받기) 안내에 따라 `git pull --ff-only`를 실행하고 내 풀이와 비교해 보세요.
+먼저 직접 풀어보세요. 오늘 오후 4시에 해설이 공개되면 IntelliJ에서 **Git → 풀(Pull)**을 선택해 [해설과 모범 코드](../../실습도움말.md#3-새-실습-자료와-해설-받기)를 받고 내 풀이와 비교해 보세요.
 
 IntelliJ IDEA에서 **오늘 날짜 폴더를 한 번만 열면** `src/question`에서 18개 문제를 모두 볼 수 있어요. 해설이 공개되면 같은 창에서 `src/solution`도 열 수 있어요.
 
 ## 1. 오늘 날짜 폴더 열기
 
-IntelliJ IDEA를 열고 시작 화면에서 Open(열기)을 클릭해요.
+IntelliJ에서 [저장소 복제](../../실습도움말.md#1-intellij에서-저장소-복제-열기)를 마쳤다면 왼쪽 **Project** 창에서 `01-java` → `2026-12-30`을 펼쳐요. 그 안에 `src`가 보이면 [JDK 21과 src 확인하기](#2-jdk-21과-src-확인하기)로 넘어가세요.
 
-![IntelliJ IDEA 시작 화면의 열기 버튼](../../assets/images/java-welcome-open.png)
+<details>
+<summary>이미 받은 날짜 폴더를 직접 열 때</summary>
 
-이미 다른 프로젝트가 열려 있다면 File 메뉴에서 Open을 선택해요.
+IntelliJ 시작 화면에서 **열기(Open)**를 클릭해요. 프로젝트가 열려 있다면 **File → Open**을 선택해요.
 
-홈 폴더에서 `kdt-cld-10th-practice` → `01-java` 순서로 들어가서 **`2026-12-30` 폴더**를 선택하고 열기를 눌러요.
+복제한 `kdt-cld-10th-practice`에서 `01-java`로 들어가 **`2026-12-30` 폴더**를 선택하고 열기를 눌러요.
 
 ![01-java에서 2026-12-30 폴더를 선택한 화면](../../assets/images/folders-practice.png)
 
 Trust Project(프로젝트 신뢰) 창이 나오면 오늘 받은 `2026-12-30` 폴더가 맞는지 확인하고 신뢰를 선택해요.
 
 ![2026-12-30 프로젝트 신뢰 화면](../../assets/images/java-trust.png)
+
+</details>
 
 ## 2. JDK 21과 src 확인하기
 
